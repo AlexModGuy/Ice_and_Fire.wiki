@@ -32,6 +32,6 @@ or
 
 Caution should be taken, as this will remove all recipes with this item as an output. An example of removing a recipe would be as follows:
 
-'mods.iceandfire.recipes.removeFireDragonForgeRecipe(<iceandfire:dragonsteel_fire_ingot>);'
+`mods.iceandfire.recipes.removeFireDragonForgeRecipe(<iceandfire:dragonsteel_fire_ingot>);`
 
 Which would remove the recipe for creating Fire Dragonsteel Ingots from the game.
