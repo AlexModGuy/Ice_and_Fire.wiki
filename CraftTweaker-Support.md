@@ -13,11 +13,8 @@ Where `input`, `bloodInput`, and `output` are all valid itemstacks.
 An example of added recipes would be as follows:
 
 `mods.iceandfire.recipes.addFireDragonForgeRecipe(<minecraft:apple>, <minecraft:milk_bucket>, <minecraft:golden_apple>);
-
 mods.iceandfire.recipes.addFireDragonForgeRecipe(<tconstruct:nuggets:4>, <minecraft:milk_bucket>, <tconstruct:edible:0>);
-
 mods.iceandfire.recipes.addFireDragonForgeRecipe(<minecraft:brick>, <minecraft:lava_bucket>, <minecraft:gold_ingot>);
-
 mods.iceandfire.recipes.addIceDragonForgeRecipe(<minecraft:dirt>, <minecraft:water_bucket>, <iceandfire:frozen_dirt>);`
 
 
