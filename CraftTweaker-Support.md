@@ -24,11 +24,11 @@ And would result in the following recipes:
 
 To remove a recipe, your 'recipes.zs' would contain:
 
-`mods.iceandfire.recipes.removeFireDragonRecipe(<output>);`
+`mods.iceandfire.recipes.removeFireDragonForgeRecipe(<output>);`
 
 or
 
-`mods.iceandfire.recipes.removeIceDragonRecipe(<output>);`
+`mods.iceandfire.recipes.removeIceDragonForgeRecipe(<output>);`
 
 Caution should be taken, as this will remove all recipes with this item as an output. An example of removing a recipe would be as follows:
 
