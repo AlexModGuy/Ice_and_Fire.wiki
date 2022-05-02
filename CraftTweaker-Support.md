@@ -1,3 +1,7 @@
+# Craft Tweaker support was removed in 2.1.7
+
+***
+
 Ice and Fire supports Craft Tweaker natively for the addition or removal of recipes to the Dragon Forges.
 
 In your `recipes.zs`,
