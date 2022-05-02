@@ -6,6 +6,7 @@ Both of them apply at the same time meaning if you specify that one dimension sh
 # Simple setup
 Navigate to your minecraft config folder and open `iceandfire-common.toml`.
 In the section `[Generation.Dimensions]` one can then specify the dimensions they want things to generate in.
+Keep in mind that the biome configs still apply. Meaning that even though you might enable Dragons to generate in the end dimension they still might not since it doesn't contain a biome that is e.g warm.
 
 # Complex setup
 Navigate to your minecraft config folder and open the sub-folder `iceandfire` (./minecraft/config/iceandfire/).
