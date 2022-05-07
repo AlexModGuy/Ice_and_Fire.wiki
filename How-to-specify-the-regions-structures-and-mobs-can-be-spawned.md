@@ -83,6 +83,10 @@ For this we would create the following file:
   ]
 }
 ```
+
+### Verifying your updated file
+To make sure what you've created is properly formatted check the contents of the file you've edited with a json formatter/validater. You can find plenty of them online e.g. [this one](https://jsonformatter.curiousconcept.com/) works quite nicely.
+
 ## The various types available
 * BIOME_CATEGORY: refers to the category a biome is in (e.g ocean, taiga, jungle, extreme_hills,...)
 * REGISTRY_NAME: refers to the actual name of the biome e.g `minecraft:warped_forest`
