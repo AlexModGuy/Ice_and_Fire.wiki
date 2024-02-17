@@ -43,7 +43,8 @@ Here is an example syntax:
 ```
 
 A generation will happen if the biome...
-- is part of the biome tags `minecraft:is_overworld` and `forge:is_hot` 
+- is part of the biome tags `minecraft:is_overworld` and `forge:is_hot`
+  - Note the usage of the word `and` here - both statements need to be true
 - is **not** part of the biome tags `minecraft:is_jungle`, `minecraft:is_badlands` and `minecraft:is_savanna`
   - Note that `negate` is set to `true`
 
