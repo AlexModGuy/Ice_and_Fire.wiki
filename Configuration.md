@@ -21,3 +21,4 @@ The current types are:
 - OCEAN (Siren Islands)
 
 This is to prevent these features from being too close to each other
+- The different types **can** generate close to each other - the distance logic only applies to features of the same type
